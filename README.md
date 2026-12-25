@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0169-majority-element) |
 ## Sorting
 |  |
@@ -48,4 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
