@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0009-palindrome-number) |
 | [0319-bulb-switcher](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Array
 |  |
 | ------- |
@@ -35,4 +36,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
