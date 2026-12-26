@@ -13,10 +13,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0485-max-consecutive-ones) |
+| [3842-toggle-light-bulbs](https://github.com/suyashhhh26/DSA-leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0169-majority-element) |
+| [3842-toggle-light-bulbs](https://github.com/suyashhhh26/DSA-leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -26,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0169-majority-element) |
+| [3842-toggle-light-bulbs](https://github.com/suyashhhh26/DSA-leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -54,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0053-maximum-subarray) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/suyashhhh26/DSA-leetcode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
