@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0009-palindrome-number) |
 | [0319-bulb-switcher](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/suyashhhh26/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/suyashhhh26/DSA-leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -66,4 +67,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/suyashhhh26/DSA-leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/suyashhhh26/DSA-leetcode/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/suyashhhh26/DSA-leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
